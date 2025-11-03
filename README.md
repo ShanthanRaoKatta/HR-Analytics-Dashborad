@@ -38,4 +38,4 @@ Logical sorting using custom conditional columns (fixes Power BI’s alphabetica
 Department insight: R&D department identified with highest attrition
 
 📸 Screenshot 
-Example Representation of the HR Dashboard ( 
+Example Representation of the HR Dashboard ( https://github.com/ShanthanRaoKatta/HR-Analytics-Dashborad/blob/main/HR%20Analytics%20.png  )
